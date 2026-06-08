@@ -93,11 +93,6 @@ Output files generate automatically in the same directory.
 pip install pandas numpy scikit-learn matplotlib
 ```
 
-Or install from requirements:
-```bash
-pip install -r requirements.txt
-```
-
 ## Output Files
 
 **output.txt** - Complete analysis report containing:
