@@ -1,0 +1,110 @@
+Dataset Overview
+----------------
+Rows: 9551
+Columns: 21
+Missing values:
+Restaurant ID: 0
+Restaurant Name: 0
+Country Code: 0
+City: 0
+Address: 0
+Locality: 0
+Locality Verbose: 0
+Longitude: 0
+Latitude: 0
+Cuisines: 9
+Average Cost for two: 0
+Currency: 0
+Has Table booking: 0
+Has Online delivery: 0
+Is delivering now: 0
+Switch to order menu: 0
+Price range: 0
+Aggregate rating: 0
+Rating color: 0
+Rating text: 0
+Votes: 0
+Duplicate rows removed: 0
+
+Exploratory Analysis Findings
+-----------------------------
+Rating statistics:
+Minimum rating: 0.0000
+Maximum rating: 4.9000
+Mean rating: 2.6664
+Median rating: 3.2000
+
+Top cities:
+New Delhi: 5473
+Gurgaon: 1118
+Noida: 1080
+Faridabad: 251
+Ghaziabad: 25
+Ahmedabad: 21
+Amritsar: 21
+Bhubaneshwar: 21
+Guwahati: 21
+Lucknow: 21
+
+Average rating by price range:
+Price range 1: 1.9999
+Price range 2: 2.9411
+Price range 3: 3.6834
+Price range 4: 3.8179
+
+Restaurant count by price range:
+Price range 1: 4444
+Price range 2: 3113
+Price range 3: 1408
+Price range 4: 586
+
+Strongest correlations:
+Price range: 0.4379
+Restaurant ID: -0.3262
+Votes: 0.3137
+Country Code: 0.2822
+Longitude: -0.1168
+Average Cost for two: 0.0518
+Latitude: 0.0005
+
+Machine Learning Results
+------------------------
+Linear Regression MSE: 1.1999
+Linear Regression R2 Score: 0.4728
+Decision Tree MSE: 0.1045
+Decision Tree R2 Score: 0.9541
+
+Best Performing Model
+---------------------
+Decision Tree Regressor
+
+Most Influential Features
+-------------------------
+Votes: 0.9796
+Longitude: 0.0113
+Latitude: 0.0045
+Average Cost for two: 0.0020
+Currency_Brazilian Real(R$): 0.0008
+Cuisines_Pizza, Fast Food: 0.0003
+Cuisines_American, Fast Food, Salad, Healthy Food: 0.0003
+City_Dehradun: 0.0001
+Cuisines_North Indian, Mughlai: 0.0001
+Currency_Dollar($): 0.0001
+
+
+
+
+Results Discussion (USER)
+
+In the dataset, there were 9551 restaurants having 21 features. The number of missing values in 
+the Cuisine column was 9 only, meaning that the dataset had no major gaps and would need minor data cleansing.
+Most restaurants in the dataset were found in New Delhi, Gurgaon, and Noida. The price ranges of restaurants 
+were investigated and revealed that highly priced restaurants had significantly higher ratings compared to low-price ranges.
+Of all the variables examined, Price Range and Votes had the highest positive correlation with the rating of restaurants.
+ This means that customer participation and high pricing can have a huge effect on the performance of a restaurant.
+Two algorithms were used in the prediction. The linear regression had an R2 score of
+ 0.4728 while the decision tree regressor had an R2 score of 0.9541. Considering these scores, decision tree regressor 
+ proved to be far much better.
+Analysis of the feature importance indicated that the most significant variable for predicting
+ ratings was votes, while other significant variables included location features and cost. Overall, the model predicted
+restaurant ratings with a high degree of accuracy.
